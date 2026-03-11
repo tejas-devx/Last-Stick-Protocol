@@ -59,7 +59,7 @@ CyberSticks
 
 ## 👨‍💻 Author
 
-**Tejas S**
+**Tejas**
 
 ---
 
